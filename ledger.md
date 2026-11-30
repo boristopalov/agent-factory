@@ -13,6 +13,13 @@ One-offs logged (no proposal): <pattern> (run count so far).
 Follow-up on earlier merged changes: <change>: target failure up, down or flat.
 ```
 
+## 2026-11-30
+Sessions reviewed: 2 (the 2026-11-23 judge thread, 01:17 to 01:20 UTC, and the coordinator's posts from 11-23 to 11-30), and 1 PR (agent-factory 19, open, no comments or reviews). The SDLC loop is still paused (since 11-03 00:07 UTC), so no triage, implement, review or test agent ran. No cmudb or glassbox PRs since cmudb PR 58 (11-04); cmudb main has one README commit Boris pushed himself on 11-23, and glassbox has no new commits. The coordinator's other posts this week answered Boris's questions about channels, not factory work. Findings: unnecessary tests 0, inconsistent code 0, scope creep 0, ignored role instructions 0, comment policy 0, wasted effort 0.
+Proposals: none. A clean week, since no agent work happened. This PR carries the ledger only and is opened against main, not stacked on PR 19.
+Earlier proposals: PR 19 (the 2026-11-23 entry, plus the 2026-11-16 entry restored onto main) is still open and waits on Boris. The suggested judge-role line "open ledger PRs against main" was offered to Boris on 11-23 and hasn't been answered; it stays a report item, since the judge can't edit its own role.
+One-offs logged (no proposal): none new. The stacked ledger PR one-off (PR 18) didn't recur; the 11-23 run and this one both opened against main, so its run count stays at 1. The 2026-11-09 one-offs weren't seen again, so their run counts stay at 1.
+Follow-up on earlier merged changes: triage no-split (PR 17): untested, no triage run since it merged. Review follow-ups answered in a PR comment (PR 17): untested, no PRs since it merged. Both get checked once the loop runs again.
+
 ## 2026-11-09
 Sessions reviewed: 42 (38 thread sessions, 3 coordinator sessions, 1 hourly loop run), and 37 PRs (cmudb 23 to 58, agent-factory 16). Transcripts read for every thread session, most in full; the coordinator from 11-03 00:18 to 20:54 UTC wasn't read. The SDLC loop has been paused since 11-03 00:07 UTC, so almost all of this is 11-02 and 11-03. Findings: unnecessary tests 1, inconsistent code 1, scope creep 3, ignored role instructions 12, comment policy 2, wasted effort 8. Outside the rubric: 1 false or unverified claim by an agent (plus 3 borderline), 1 by the coordinator.
 Proposals:
